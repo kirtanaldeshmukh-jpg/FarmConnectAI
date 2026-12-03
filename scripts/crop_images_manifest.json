@@ -1,0 +1,464 @@
+{
+  "rice": {
+    "image_url": "/uploads/crops/rice.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Rice)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg/330px-20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "wheat": {
+    "image_url": "/uploads/crops/wheat.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Wheat)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Vehn%C3%A4pelto_6.jpg/330px-Vehn%C3%A4pelto_6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "maize": {
+    "image_url": "/uploads/crops/maize.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Maize)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg/330px-Zea_mays_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-283.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ragi": {
+    "image_url": "/uploads/crops/ragi.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Finger_millet)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Finger_millet_3_11-21-02.jpg/330px-Finger_millet_3_11-21-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "jowar": {
+    "image_url": "/uploads/crops/jowar.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Sorghum)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Sorghum_bicolor03.jpg/330px-Sorghum_bicolor03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "bajra": {
+    "image_url": "/uploads/crops/bajra.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Pearl_millet)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Grain_millet%2C_early_grain_fill%2C_Tifton%2C_7-3-02.jpg/330px-Grain_millet%2C_early_grain_fill%2C_Tifton%2C_7-3-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "barley": {
+    "image_url": "/uploads/crops/barley.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Barley)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Barley_%28Hordeum_vulgare%29_-_United_States_National_Arboretum_-_24_May_2009.jpg/330px-Barley_%28Hordeum_vulgare%29_-_United_States_National_Arboretum_-_24_May_2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "oats": {
+    "image_url": "/uploads/crops/oats.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Oat)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/AvenaSativa3.jpg/330px-AvenaSativa3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "tomato": {
+    "image_url": "/uploads/crops/tomato.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Tomato)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tomato_je.jpg/330px-Tomato_je.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "onion": {
+    "image_url": "/uploads/crops/onion.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Onion)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/330px-Mixed_onions.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "potato": {
+    "image_url": "/uploads/crops/potato.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Potato)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/330px-Patates.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "brinjal": {
+    "image_url": "/uploads/crops/brinjal.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Eggplant)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Solanum_melongena_24_08_2012_%281%29.JPG/330px-Solanum_melongena_24_08_2012_%281%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cabbage": {
+    "image_url": "/uploads/crops/cabbage.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cabbage)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Cabbage_and_cross_section_on_white.jpg/330px-Cabbage_and_cross_section_on_white.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cauliflower": {
+    "image_url": "/uploads/crops/cauliflower.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cauliflower)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/330px-Chou-fleur_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "carrot": {
+    "image_url": "/uploads/crops/carrot.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Carrot)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vegetable-Carrot-Bundle-wStalks.jpg/330px-Vegetable-Carrot-Bundle-wStalks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "beans": {
+    "image_url": "/uploads/crops/beans.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Green_bean)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Heaps_of_beans.jpg/330px-Heaps_of_beans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "green-chilli": {
+    "image_url": "/uploads/crops/green-chilli.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Chili_pepper)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Madame_Jeanette_and_other_chillies.jpg/330px-Madame_Jeanette_and_other_chillies.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "capsicum": {
+    "image_url": "/uploads/crops/capsicum.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Bell_pepper)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Green-Yellow-Red-Pepper-2009.jpg/330px-Green-Yellow-Red-Pepper-2009.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cucumber": {
+    "image_url": "/uploads/crops/cucumber.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cucumber)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/ARS_cucumber.jpg/330px-ARS_cucumber.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "okra": {
+    "image_url": "/uploads/crops/okra.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Okra)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Hong_Kong_Okra_Aug_25_2012.JPG/330px-Hong_Kong_Okra_Aug_25_2012.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "spinach": {
+    "image_url": "/uploads/crops/spinach.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Spinach)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Spinacia_oleracea_Spinazie_bloeiend.jpg/330px-Spinacia_oleracea_Spinazie_bloeiend.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "radish": {
+    "image_url": "/uploads/crops/radish.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Radish)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Radish_3371103037_4ab07db0bf_o.jpg/330px-Radish_3371103037_4ab07db0bf_o.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "beetroot": {
+    "image_url": "/uploads/crops/beetroot.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Beetroot)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Detroitdarkredbeets.png/330px-Detroitdarkredbeets.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "pumpkin": {
+    "image_url": "/uploads/crops/pumpkin.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Pumpkin)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/FrenchMarketPumpkinsB.jpg/330px-FrenchMarketPumpkinsB.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "bottle-gourd": {
+    "image_url": "/uploads/crops/bottle-gourd.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Calabash)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Courge_encore_verte.jpg/330px-Courge_encore_verte.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "bitter-gourd": {
+    "image_url": "/uploads/crops/bitter-gourd.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Momordica_charantia)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg/330px-Momordica_charantia_charantia_-_amantedarmanin_-_133139850.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "ridge-gourd": {
+    "image_url": "/uploads/crops/ridge-gourd.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Luffa_acutangula)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Luffa_acutangula_Chinese_okra.jpg/330px-Luffa_acutangula_Chinese_okra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "snake-gourd": {
+    "image_url": "/uploads/crops/snake-gourd.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Trichosanthes_cucumerina)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Trichosanthes_cucumerina_var._anguina_compose.jpg/330px-Trichosanthes_cucumerina_var._anguina_compose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "drumstick": {
+    "image_url": "/uploads/crops/drumstick.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Moringa_oleifera)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DrumstickFlower.jpg/330px-DrumstickFlower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "peas": {
+    "image_url": "/uploads/crops/peas.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Pea)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Doperwt_rijserwt_peulen_Pisum_sativum.jpg/330px-Doperwt_rijserwt_peulen_Pisum_sativum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "sweet-corn": {
+    "image_url": "/uploads/crops/sweet-corn.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Sweet_corn)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/VegCorn.jpg/330px-VegCorn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "garlic": {
+    "image_url": "/uploads/crops/garlic.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Garlic)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Allium_sativum_Woodwill_1793.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "ginger": {
+    "image_url": "/uploads/crops/ginger.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Ginger)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Koeh-146-no_text.jpg/330px-Koeh-146-no_text.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "mango": {
+    "image_url": "/uploads/crops/mango.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Mango)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/330px-Mangos_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "banana": {
+    "image_url": "/uploads/crops/banana.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Banana)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Bananavarieties.jpg/330px-Bananavarieties.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "apple": {
+    "image_url": "/uploads/crops/apple.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Apple)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/330px-Pink_lady_and_cross_section.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "orange": {
+    "image_url": "/uploads/crops/orange.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Orange_(fruit))",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/330px-Oranges_-_whole-halved-segment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "grapes": {
+    "image_url": "/uploads/crops/grapes.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Grape)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Grapes%2C_Rostov-on-Don%2C_Russia.jpg/330px-Grapes%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "papaya": {
+    "image_url": "/uploads/crops/papaya.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Papaya)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg/330px-Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "pineapple": {
+    "image_url": "/uploads/crops/pineapple.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Pineapple)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg/330px-%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "watermelon": {
+    "image_url": "/uploads/crops/watermelon.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Watermelon)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg/330px-Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "pomegranate": {
+    "image_url": "/uploads/crops/pomegranate.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Pomegranate)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/330px-Pomegranate_Juice_%282019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "guava": {
+    "image_url": "/uploads/crops/guava.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Guava)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Guava_pink_fruit.jpg/330px-Guava_pink_fruit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "lemon": {
+    "image_url": "/uploads/crops/lemon.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Lemon)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/P1030323.JPG/330px-P1030323.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "jackfruit": {
+    "image_url": "/uploads/crops/jackfruit.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Jackfruit)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/The_jackfruit_is_holding_on_to_the_tree.jpg/330px-The_jackfruit_is_holding_on_to_the_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "sapota": {
+    "image_url": "/uploads/crops/sapota.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Manilkara_zapota)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg/330px-%E0%B4%B8%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "coconut": {
+    "image_url": "/uploads/crops/coconut.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Coconut)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg/330px-Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dragon-fruit": {
+    "image_url": "/uploads/crops/dragon-fruit.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Dragon_fruit)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pitaya_cross_section_ed2.jpg/330px-Pitaya_cross_section_ed2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "avocado": {
+    "image_url": "/uploads/crops/avocado.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Avocado)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Persea_americana_fruit_2.JPG/330px-Persea_americana_fruit_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "custard-apple": {
+    "image_url": "/uploads/crops/custard-apple.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Annona_squamosa)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sugar_apple_on_tree.jpg/330px-Sugar_apple_on_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "toor-dal": {
+    "image_url": "/uploads/crops/toor-dal.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Pigeon_pea)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Cajanus_cajan_Blanco1.167-cropped.jpg/330px-Cajanus_cajan_Blanco1.167-cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "green-gram": {
+    "image_url": "/uploads/crops/green-gram.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Mung_bean)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mung_beans_%28Vigna_radiata%29.jpg/330px-Mung_beans_%28Vigna_radiata%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "black-gram": {
+    "image_url": "/uploads/crops/black-gram.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Vigna_mungo)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Black_gram.jpg/330px-Black_gram.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "bengal-gram": {
+    "image_url": "/uploads/crops/bengal-gram.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Chickpea)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chickpea_BNC.jpg/330px-Chickpea_BNC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "lentils": {
+    "image_url": "/uploads/crops/lentils.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Lentil)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/3_types_of_lentil.png/330px-3_types_of_lentil.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "turmeric": {
+    "image_url": "/uploads/crops/turmeric.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Turmeric)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Turmeric_inflorescence.jpg/330px-Turmeric_inflorescence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "coriander": {
+    "image_url": "/uploads/crops/coriander.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Coriander)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg/330px-Coriandrum_sativum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-193.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cumin": {
+    "image_url": "/uploads/crops/cumin.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cumin)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg/330px-Cuminum_cyminum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-198.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "black-pepper": {
+    "image_url": "/uploads/crops/black-pepper.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Black_pepper)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg/330px-Piper_nigrum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-107.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cardamom": {
+    "image_url": "/uploads/crops/cardamom.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cardamom)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/02017_0119_Kardamom%2C_Winter_in_den_Beskiden.jpg/330px-02017_0119_Kardamom%2C_Winter_in_den_Beskiden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cloves": {
+    "image_url": "/uploads/crops/cloves.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Clove)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg/330px-Syzygium_aromaticum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-030.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cinnamon": {
+    "image_url": "/uploads/crops/cinnamon.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cinnamon)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Cinnamomum_verum_spices.jpg/330px-Cinnamomum_verum_spices.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "dry-chilli": {
+    "image_url": "/uploads/crops/dry-chilli.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cayenne_pepper)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Capsicum_annuum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-027.jpg/330px-Capsicum_annuum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-027.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "groundnut": {
+    "image_url": "/uploads/crops/groundnut.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Peanut)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Arachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg/330px-Arachis_hypogaea_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-163.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "soybean": {
+    "image_url": "/uploads/crops/soybean.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Soybean)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Soybean.USDA.jpg/330px-Soybean.USDA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "sunflower": {
+    "image_url": "/uploads/crops/sunflower.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Common_sunflower)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Sunflower_sky_backdrop.jpg/330px-Sunflower_sky_backdrop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "sesame": {
+    "image_url": "/uploads/crops/sesame.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Sesame)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Sesamum_indicum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-129.jpg/330px-Sesamum_indicum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-129.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "cotton": {
+    "image_url": "/uploads/crops/cotton.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cotton)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/CottonPlant.JPG/330px-CottonPlant.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "sugarcane": {
+    "image_url": "/uploads/crops/sugarcane.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Sugarcane)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Saccharum_officinarum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-125.jpg/330px-Saccharum_officinarum_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-125.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "mustard": {
+    "image_url": "/uploads/crops/mustard.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Mustard_seed)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Mustard.png/330px-Mustard.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "coffee": {
+    "image_url": "/uploads/crops/coffee.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Coffee_bean)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Roasted_coffee_beans.jpg/330px-Roasted_coffee_beans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "tea": {
+    "image_url": "/uploads/crops/tea.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Tea)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Longjing_tea_steeping_in_gaiwan.jpg/330px-Longjing_tea_steeping_in_gaiwan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "muskmelon": {
+    "image_url": "/uploads/crops/muskmelon.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Cantaloupe)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Meloen_vrucht_met_bloem.jpg/330px-Meloen_vrucht_met_bloem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "chickpeas": {
+    "image_url": "/uploads/crops/chickpeas.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Chickpea)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Chickpea_BNC.jpg/330px-Chickpea_BNC.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "field-peas": {
+    "image_url": "/uploads/crops/field-peas.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Split_pea)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Split_pea.jpg/330px-Split_pea.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "fenugreek": {
+    "image_url": "/uploads/crops/fenugreek.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Fenugreek)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Illustration_Trigonella_foenum-graecum0_clean.jpg/330px-Illustration_Trigonella_foenum-graecum0_clean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "fennel": {
+    "image_url": "/uploads/crops/fennel.webp",
+    "source_attribution": "Wikimedia Commons / Wikipedia (https://en.wikipedia.org/wiki/Fennel)",
+    "license_info": "Wikimedia Commons Open License (via Wikipedia REST API)",
+    "source_image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Foeniculum_July_2011-1a.jpg/330px-Foeniculum_July_2011-1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+}
